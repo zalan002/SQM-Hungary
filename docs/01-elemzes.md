@@ -241,7 +241,7 @@ Terasz, erkély · Pince, tároló, műhely · Egyéb
 ## 9. Döntések és feltételezések
 
 - A landing **magyar nyelvű**, B2B hangvétel.
-- A telefonszám és e-mail a weboldalról: **06 20 208 8779**, **info@sqm-hungary.hu**.
+- A telefonszám és e-mail a weboldalról: **06 20 264 0237**, **info@sqm-hungary.hu**.
 - A nav-menü a lead-gen oldalon **minimalizált** (a klasszikus elterelő menüpontok helyett
   egyetlen „Ajánlatkérés" CTA + telefon), de a fő szekciókra mutató ugrólinkek megmaradnak.
 - A design az AI-képek helyén **placeholdert** használ, a meglévő valós fotókat viszont

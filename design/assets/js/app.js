@@ -403,7 +403,7 @@
     }
     function onError(msg) {
       submitting = false; elNext.removeAttribute("disabled");
-      elErr.textContent = msg || "Hiba történt a küldés során. Kérjük, próbálja újra, vagy hívjon minket: 06 20 208 8779.";
+      elErr.textContent = msg || "Hiba történt a küldés során. Kérjük, próbálja újra, vagy hívjon minket: 06 20 264 0237.";
     }
 
     if (CFG.DEMO_MODE) {
